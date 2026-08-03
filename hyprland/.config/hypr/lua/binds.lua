@@ -51,10 +51,8 @@ hl.bind("SUPER + down", hl.dsp.workspace.move({ workspace = 11, monitor = "r" })
 hl.bind("SUPER + mouse:272", hl.dsp.window.drag(), { mouse = true })
 hl.bind("SUPER + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
--- bind = $mainMod SHIFT, S, exec, \
--- area=$(slurp) && \
--- grim -g "$area" - | swappy -f -
---
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("area=$(slurp) && grim -g \"$area\" - | swappy -f -"))
+
 -- bind = $mainMod SHIFT, P, exec, \
 -- magick -size 1440x900 xc:white png:- | swappy -f -
 --

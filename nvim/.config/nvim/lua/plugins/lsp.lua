@@ -34,6 +34,7 @@ return {
                 "html",
                 "lua_ls",
                 "marksman",
+                "ols",
                 -- "roslyn", not available currently via mason
                 "sqlls",
                 "ts_ls",
