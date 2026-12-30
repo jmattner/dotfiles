@@ -48,6 +48,7 @@ return {
                     "coroutine",
                     "print",
                     "ipairs",
+                    "rex",
                 },
             },
         })
